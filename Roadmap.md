@@ -1,0 +1,35 @@
+# 2019 Roadmap for Vue-Nuggets
+
+### Issues
+Accept issues from the community and self-identify issues and fix them quickly! 🏃 
+1. ☠️ When maxCount is not a multiple of count or stepInterval, the last increment should not increase the count beyond maxCount and the last decrement should not decrease the count below count.
+
+### Enhancements
+Accept enhancement requests from the community and self-identify enhancements and work on them! 👨‍💻
+1. Currently have a open "enhancement" request for the Bag Count component
+
+### New components
+Keep identifying new components in the e-commerce sphere!
+1. Layout switcher
+2. Image carousel
+3. Modals
+4. Infinite Scroll
+
+### NPM Package
+Publish the library as a NPM package. Currently don't know how 😢
+
+### Incorporate Storybook
+This is currently work in progress. Storybook components can be viewed [here](https://shreerang.github.io/Vue-Nuggets). The Vue integration for Storybook does not seem to be great, at least with their current version. Props are not working as expected. Addons are not working as expected. Have filed a [Github issue](https://github.com/storybooks/storybook/issues/5211) with Storybook
+
+### Create demo page(s)
+All demos are currently hosted on the [Heroku site](https://ecommerce-vue-nuggets.herokuapp.com). I also wish to include more real time demos like:
+1. Search/ Browse page
+2. PDP page
+3. Quantity Selector with inline warnings
+4. ...
+
+### Get some level of adoption
+It would be great, if somebody uses these components in production 🥇Create a "used-by" section. Hope to see it fill up 🤞😄
+
+### Get possible sponsor(s)/ Set up Patreon/ Set up Kofi
+Working on this library is taking up time. Should I set up at least a Kofi, if not Patreon? 🤔
