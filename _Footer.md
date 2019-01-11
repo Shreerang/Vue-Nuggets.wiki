@@ -1,1 +1,2 @@
-Created with ❤️by [Shreerang Patwardhan](https://twitter.com/shreerangp) using [VueJs](https://vuejs.org/) 💚
+Created with ❤️by [Shreerang Patwardhan](https://twitter.com/shreerangp) using [VueJs](https://vuejs.org/)
+You can [buy me ☕️](ko-fi.com/shreerangp) if you love my content and want me to keep building this library 👨‍💻 
