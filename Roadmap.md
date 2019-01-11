@@ -41,4 +41,5 @@ All demos are currently hosted on the [Heroku site](https://ecommerce-vue-nugget
 It would be great, if somebody uses these components in production 🥇Create a "used-by" section. Hope to see it fill up 🤞😄
 
 ### Get possible sponsor(s)/ Set up Kofi ☕️
-Working on this library is taking up time. Should I set up at least a Kofi, if not Patreon? 🤔
+~~ Working on this library is taking up time. Should I set up at least a Kofi, if not Patreon? 🤔 ~~
+Set up my [Ko-fi page](https://ko-fi.com/shreerangp) ☕️❤️
