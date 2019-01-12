@@ -19,7 +19,7 @@ Keep identifying new components in the e-commerce sphere! Following are the plan
 7. Footer
 8. Single fixed column and single scrollable column (Use cases: PDP for Desktop or Bag page or Order Details)
 9. Credit card detection
-10. Checkout with PayPal button
+10. Checkout with PayPal button (https://developer.paypal.com/docs/checkout/)
 
 ### Unit Testing 🔬
 Bring unit test coverage to as close as **100%**
