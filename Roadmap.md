@@ -2,11 +2,11 @@
 
 ### Issues ☠️
 Accept issues from the community and self-identify issues and fix them quickly! 🏃 
-1. When maxCount is not a multiple of count or stepInterval, the last increment should not increase the count beyond maxCount and the last decrement should not decrease the count below count.
+All issues are tracked here - https://github.com/Shreerang/Vue-Nuggets/issues
 
 ### Enhancements 🚧 
 Accept enhancement requests from the community and self-identify enhancements and work on them! 👨‍💻
-1. Currently have a open "enhancement" request for the Bag Count component
+All enhancements are tracked here - https://github.com/Shreerang/Vue-Nuggets/issues
 
 ### New components 💡
 Keep identifying new components in the e-commerce sphere! Following are the planned components for 2019.
