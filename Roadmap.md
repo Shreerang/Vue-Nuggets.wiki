@@ -25,12 +25,15 @@ Keep identifying new components in the e-commerce sphere! Following are the plan
 Bring unit test coverage to as close as **100%**
 
 ### NPM Package 📦
-Publish the library as a NPM package. Currently don't know how 😢
+~~Publish the library as a NPM package. Currently don't know how 😢~~
+Library is now available as a [NPM Package](https://www.npmjs.com/package/ecommerce-ui-nuggets)
 
 ### Incorporate Storybook 📖
 This is currently work in progress. Storybook components can be viewed [here](https://shreerang.github.io/Vue-Nuggets). The Vue integration for Storybook does not seem to be great, at least with their current version. Props are not working as expected. Addons are not working as expected. Have filed a [Github issue](https://github.com/storybooks/storybook/issues/5211) with Storybook
 
 ### Create demo page(s) 🎆
+Demo [Github Repo][(https://github.com/Shreerang/Vue-Nuggets-Demo) is now in place.
+
 All demos are currently hosted on the [Heroku site](https://ecommerce-vue-nuggets.herokuapp.com). I also wish to include more real time demos like:
 1. Search/ Browse page
 2. PDP page
