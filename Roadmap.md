@@ -26,6 +26,7 @@ Bring unit test coverage to as close as **100%**
 
 ### NPM Package 📦
 ~~Publish the library as a NPM package. Currently don't know how 😢~~
+
 Library is now available as a [NPM Package](https://www.npmjs.com/package/ecommerce-ui-nuggets)
 
 ### Incorporate Storybook 📖
