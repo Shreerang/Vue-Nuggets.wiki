@@ -16,7 +16,10 @@ Keep identifying new components in the e-commerce sphere! Following are the plan
 4. Infinite Scroll
 5. Accordion for PDP
 6. Shop our brands for multi brand sites
-7. Footer
+7. ~~Footer~~
+
+    <span style="color: #42b983">I started working on the Footer as a component but then soon realized that it is mostly a Grid always. Be it a  single line footer or a multi-column footer, it can be very easily implemented using the Grid component. The footer seen on the demo site is created using the Grid component and I will include more examples of footers on the demo site.</span>
+
 8. Single fixed column and single scrollable column (Use cases: PDP for Desktop or Bag page or Order Details)
 9. Credit card detection
 10. Checkout with PayPal button (https://developer.paypal.com/docs/checkout/)
