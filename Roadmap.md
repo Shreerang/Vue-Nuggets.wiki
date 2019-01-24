@@ -14,7 +14,9 @@ Keep identifying new components in the e-commerce sphere! Following are the plan
 2. Image carousel
 3. Modals
 4. Infinite Scroll
-5. Accordion for PDP
+5. 👨‍💻Accordion for PDP
+
+    > I have started working on this component. This component will be truly dynamic, so as to even create an accordion with different content structure in each fold.
 6. 🚨**~~Shop our brands for multi brand sites~~**
 
     > I started working on the Shop Our Brands component and like Footer realized that it is just an implementation of the Grid component. I will include this in the examples. A separate component is not required.
