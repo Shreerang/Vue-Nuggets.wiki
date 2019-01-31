@@ -14,9 +14,11 @@ Keep identifying new components in the e-commerce sphere! Following are the plan
 2. Image carousel
 3. Modals
 4. Infinite Scroll
-5. 👨‍💻Accordion for PDP
+5. 🚨Accordion for PDP
 
     > I have started working on this component. This component will be truly dynamic, so as to even create an accordion with different content structure in each fold.
+
+    > ⌛The component is built and available for testing in the Nuggets [Demo Code base](https://github.com/Shreerang/Vue-Nuggets-Demo). A live demo 🍿is available [here](https://ecommerce-vue-nuggets.herokuapp.com/)
 6. 🚨**~~Shop our brands for multi brand sites~~**
 
     > I started working on the Shop Our Brands component and like Footer realized that it is just an implementation of the Grid component. I will include this in the examples. A separate component is not required.
@@ -25,7 +27,23 @@ Keep identifying new components in the e-commerce sphere! Following are the plan
     > I started working on the Footer as a component but then soon realized that it is mostly a Grid always. Be it a  single line footer or a multi-column footer, it can be very easily implemented using the Grid component. The footer seen on the demo site is created using the Grid component and I will include more examples of footers on the demo site.
 
 8. Single fixed column and single scrollable column (Use cases: PDP for Desktop or Bag page or Order Details)
-9. Credit card detection
+9. 👨‍💻**Credit card detection**
+
+    > I have started developing the credit card component. Some of the things I have planned on including.
+
+    >   1. **Credit Card Field**
+    >       - Determine the maxLength of the field based on the credit card type
+    >       - Based on the credit card number show the icon of the payment provider.
+    >       - I am currently including a regex for Visa, Discover, Amex, Diner's, MasterCard and JCB. However, I want to make this component truly global and configurable. So what are the other credit card companies that need to be covered? 🤔
+    >       - There also needs to be provision for a custom credit card like a Store Card (e.g. Amazon, Gap Brands, Macy's, William-Sonoma, etc.) number regex and also a icon for that. Is there a regex to identify these store credit cards? I have posted a question on [StackOverflow](https://stackoverflow.com/questions/54453683/regex-to-identify-store-credit-card-numbers) asking the same.
+    >   2. **CVV Field**
+    >       - Determine the length of the filed based on the type of card.
+    >       - If a custom brand credit card is an option then they sometimes do not have a CVV field at all.
+    >   3. **Name on card filed**
+    >       - This field will be optional. A lot of sites don't ask for this! Some do. 🤷
+    >   4. **Masking the inputs**
+    >       - I want to have all of the 4 credit card input fields to be masked. Users are less prone to making a mistake filling in the information based on this [article](https://baymard.com/checkout-usability/credit-card-patterns)
+
 10. Checkout with PayPal button (https://developer.paypal.com/docs/checkout/)
 
 ### Unit Testing 🔬
